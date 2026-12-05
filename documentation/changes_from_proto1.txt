@@ -8,3 +8,4 @@
 8. shaved off bottom and top of pcb. reducing by about 10mm
 9. oscillators decoupling caps moved to power pin not OE pin
 10. mode boot selector switch closer to qspi flash ic
+11. ADC1V8 (was ADC1v8 lower case) connected from bga ball to regulator.

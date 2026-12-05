@@ -70,6 +70,28 @@
 				)
 			)
 			(property "LCSC PN" "C1519081"
+				(at 27.178 6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Arrow Price/Stock" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4973,7 +4995,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 3.81 0)
 					(length 7.62)
 					(name "DXP_0"
@@ -4991,7 +5013,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 1.27 0)
 					(length 7.62)
 					(name "DXN_0"
@@ -6333,7 +6355,7 @@
 						(type none)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 1.27 0)
 					(length 7.62)
 					(name "GND"
@@ -6351,7 +6373,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -64.77 0)
 					(length 7.62)
 					(name "GND"
@@ -6369,7 +6391,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -1.27 0)
 					(length 7.62)
 					(name "GND"
@@ -6387,7 +6409,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -67.31 0)
 					(length 7.62)
 					(name "GND"
@@ -6405,7 +6427,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -3.81 0)
 					(length 7.62)
 					(name "GND"
@@ -6423,7 +6445,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -6.35 0)
 					(length 7.62)
 					(name "GND"
@@ -6441,8 +6463,8 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 0 -69.85 0)
+				(pin passive line
+					(at 0 -72.39 0)
 					(length 7.62)
 					(name "GND"
 						(effects
@@ -6459,7 +6481,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -69.85 0)
 					(length 7.62)
 					(name "GND"
@@ -6477,7 +6499,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -54.61 180)
 					(length 7.62)
 					(name "GND"
@@ -6495,7 +6517,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -52.07 180)
 					(length 7.62)
 					(name "GND"
@@ -6513,7 +6535,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -8.89 0)
 					(length 7.62)
 					(name "GND"
@@ -6531,7 +6553,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -11.43 0)
 					(length 7.62)
 					(name "GND"
@@ -6549,7 +6571,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -49.53 180)
 					(length 7.62)
 					(name "GND"
@@ -6567,7 +6589,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -46.99 180)
 					(length 7.62)
 					(name "GND"
@@ -6585,7 +6607,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -44.45 180)
 					(length 7.62)
 					(name "GND"
@@ -6603,7 +6625,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -13.97 0)
 					(length 7.62)
 					(name "GND"
@@ -6621,7 +6643,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -16.51 0)
 					(length 7.62)
 					(name "GND"
@@ -6639,7 +6661,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -41.91 180)
 					(length 7.62)
 					(name "GND"
@@ -6657,7 +6679,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -39.37 180)
 					(length 7.62)
 					(name "GND"
@@ -6675,7 +6697,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -36.83 180)
 					(length 7.62)
 					(name "GND"
@@ -6693,7 +6715,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -19.05 0)
 					(length 7.62)
 					(name "GND"
@@ -6711,7 +6733,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -21.59 0)
 					(length 7.62)
 					(name "GND"
@@ -6729,7 +6751,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -34.29 180)
 					(length 7.62)
 					(name "GND"
@@ -6747,7 +6769,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -24.13 0)
 					(length 7.62)
 					(name "GND"
@@ -6765,7 +6787,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -26.67 0)
 					(length 7.62)
 					(name "GND"
@@ -6783,7 +6805,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -31.75 180)
 					(length 7.62)
 					(name "GND"
@@ -6801,7 +6823,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -29.21 180)
 					(length 7.62)
 					(name "GND"
@@ -6819,7 +6841,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -26.67 180)
 					(length 7.62)
 					(name "GND"
@@ -6837,7 +6859,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -29.21 0)
 					(length 7.62)
 					(name "GND"
@@ -6855,7 +6877,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -24.13 180)
 					(length 7.62)
 					(name "GND"
@@ -6873,7 +6895,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -21.59 180)
 					(length 7.62)
 					(name "GND"
@@ -6891,7 +6913,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -31.75 0)
 					(length 7.62)
 					(name "GND"
@@ -6909,7 +6931,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -34.29 0)
 					(length 7.62)
 					(name "GND"
@@ -6927,7 +6949,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -19.05 180)
 					(length 7.62)
 					(name "GND"
@@ -6945,7 +6967,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -16.51 180)
 					(length 7.62)
 					(name "GND"
@@ -6963,7 +6985,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -36.83 0)
 					(length 7.62)
 					(name "GND"
@@ -6981,7 +7003,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -39.37 0)
 					(length 7.62)
 					(name "GND"
@@ -6999,7 +7021,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -13.97 180)
 					(length 7.62)
 					(name "GND"
@@ -7017,7 +7039,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -11.43 180)
 					(length 7.62)
 					(name "GND"
@@ -7035,7 +7057,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -8.89 180)
 					(length 7.62)
 					(name "GND"
@@ -7053,7 +7075,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -41.91 0)
 					(length 7.62)
 					(name "GND"
@@ -7071,7 +7093,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -44.45 0)
 					(length 7.62)
 					(name "GND"
@@ -7089,7 +7111,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -6.35 180)
 					(length 7.62)
 					(name "GND"
@@ -7107,7 +7129,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -3.81 180)
 					(length 7.62)
 					(name "GND"
@@ -7125,7 +7147,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -1.27 180)
 					(length 7.62)
 					(name "GND"
@@ -7143,7 +7165,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -46.99 0)
 					(length 7.62)
 					(name "GND"
@@ -7161,7 +7183,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 1.27 180)
 					(length 7.62)
 					(name "GND"
@@ -7179,7 +7201,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -69.85 180)
 					(length 7.62)
 					(name "GND"
@@ -7197,7 +7219,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -49.53 0)
 					(length 7.62)
 					(name "GND"
@@ -7215,7 +7237,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -52.07 0)
 					(length 7.62)
 					(name "GND"
@@ -7233,7 +7255,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -67.31 180)
 					(length 7.62)
 					(name "GND"
@@ -7251,7 +7273,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -54.61 0)
 					(length 7.62)
 					(name "GND"
@@ -7269,7 +7291,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -64.77 180)
 					(length 7.62)
 					(name "GND"
@@ -7287,7 +7309,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -57.15 0)
 					(length 7.62)
 					(name "GND"
@@ -7305,7 +7327,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -62.23 180)
 					(length 7.62)
 					(name "GND"
@@ -7323,7 +7345,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -59.69 0)
 					(length 7.62)
 					(name "GND"
@@ -7341,7 +7363,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -59.69 180)
 					(length 7.62)
 					(name "GND"
@@ -7359,7 +7381,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -62.23 0)
 					(length 7.62)
 					(name "GND"
@@ -7377,7 +7399,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 40.64 -57.15 180)
 					(length 7.62)
 					(name "GND"
@@ -7836,6 +7858,146 @@
 			)
 		)
 		(uuid "f67ba9c0-4753-4569-98f3-0cf757adbef5")
+	)
+	(no_connect
+		(at 68.58 46.99)
+		(uuid "01e95534-a36c-4424-9793-9f7bfafce9a4")
+	)
+	(no_connect
+		(at 171.45 147.32)
+		(uuid "02b2734c-89e6-4e3b-9d73-ce9ea4f1084a")
+	)
+	(no_connect
+		(at 265.43 54.61)
+		(uuid "0e10e48a-a6ce-45db-aaed-5443d8da44ee")
+	)
+	(no_connect
+		(at 265.43 31.75)
+		(uuid "18452810-4662-47e6-8823-f925d380d1aa")
+	)
+	(no_connect
+		(at 68.58 92.71)
+		(uuid "1aa8eb2b-b042-4479-91a1-275b204bf186")
+	)
+	(no_connect
+		(at 171.45 48.26)
+		(uuid "1fe3df1b-9446-41e3-80cb-9f68a176a995")
+	)
+	(no_connect
+		(at 265.43 118.11)
+		(uuid "2610a5aa-f48b-4ebe-adca-640513c965fe")
+	)
+	(no_connect
+		(at 171.45 142.24)
+		(uuid "2615ee31-68d5-459b-a0ec-f6e7eb5e4982")
+	)
+	(no_connect
+		(at 265.43 113.03)
+		(uuid "2653e544-f280-46d8-8c49-14081402ec4c")
+	)
+	(no_connect
+		(at 265.43 143.51)
+		(uuid "3e0c8523-221a-4944-b1a2-2d3317466b9a")
+	)
+	(no_connect
+		(at 265.43 34.29)
+		(uuid "4d66d04c-ceed-490a-87df-6115f3e9f4c3")
+	)
+	(no_connect
+		(at 265.43 49.53)
+		(uuid "4e3ffbd4-561e-4024-97f5-ecbd63548f6e")
+	)
+	(no_connect
+		(at 265.43 39.37)
+		(uuid "5b335aae-6a4a-42c8-86d8-cd0b533bc1c1")
+	)
+	(no_connect
+		(at 265.43 100.33)
+		(uuid "626f8fb2-f2e6-4f98-876b-48e57114dae3")
+	)
+	(no_connect
+		(at 265.43 107.95)
+		(uuid "6839477a-ae7f-451f-b11c-196c98c21c82")
+	)
+	(no_connect
+		(at 265.43 26.67)
+		(uuid "69d99a87-3537-474e-8bb0-a7fed705e5e4")
+	)
+	(no_connect
+		(at 68.58 95.25)
+		(uuid "72a3df07-ad99-4caa-92b4-c8e03b691f19")
+	)
+	(no_connect
+		(at 265.43 105.41)
+		(uuid "77021e0a-7606-4368-bfef-679437cfa582")
+	)
+	(no_connect
+		(at 171.45 121.92)
+		(uuid "77c7ded5-8ac6-4c3c-b437-f2e9d6042936")
+	)
+	(no_connect
+		(at 171.45 119.38)
+		(uuid "84c4df35-2f13-45d7-ac6c-d9b54d1a5793")
+	)
+	(no_connect
+		(at 265.43 29.21)
+		(uuid "8fa0c3ce-4bc4-4b72-9d57-aff25498865a")
+	)
+	(no_connect
+		(at 171.45 27.94)
+		(uuid "96eb9ece-68fd-4078-a289-af8623599193")
+	)
+	(no_connect
+		(at 265.43 115.57)
+		(uuid "99d874ad-9a46-43b6-82e7-abf22637ead5")
+	)
+	(no_connect
+		(at 265.43 52.07)
+		(uuid "a4ada8bd-651d-40ab-8234-593df6e927f7")
+	)
+	(no_connect
+		(at 265.43 36.83)
+		(uuid "aebda5d9-2ced-4a5b-9c3f-0103d7aa5322")
+	)
+	(no_connect
+		(at 265.43 46.99)
+		(uuid "b38ad1cf-2ffd-4b95-938b-33adeddce04c")
+	)
+	(no_connect
+		(at 68.58 54.61)
+		(uuid "ba8623f2-62f5-43d2-824a-879f6798e0b3")
+	)
+	(no_connect
+		(at 265.43 110.49)
+		(uuid "c6225fea-7cdd-4352-b112-3e5e5584862c")
+	)
+	(no_connect
+		(at 265.43 146.05)
+		(uuid "c81bc56a-2ab0-4322-9b2d-fa3d3c34b78f")
+	)
+	(no_connect
+		(at 171.45 30.48)
+		(uuid "cee38498-a9b2-4999-82e1-b9c6f25fbe4a")
+	)
+	(no_connect
+		(at 171.45 139.7)
+		(uuid "e09083e3-13af-4c95-9a85-5723d000db25")
+	)
+	(no_connect
+		(at 171.45 50.8)
+		(uuid "e4eb9277-3416-4ad6-b7d1-bf8d3676d8ce")
+	)
+	(no_connect
+		(at 171.45 33.02)
+		(uuid "ef2853ce-cc32-4ada-8684-86f23b2dc8cd")
+	)
+	(no_connect
+		(at 171.45 144.78)
+		(uuid "f108f2b2-e378-4c05-a7c9-3b375c7bc7b5")
+	)
+	(no_connect
+		(at 265.43 97.79)
+		(uuid "fa200d0e-3e4f-4909-8b42-6cfc72cfd75c")
 	)
 	(global_label "JB4_N"
 		(shape input)
@@ -10069,7 +10231,7 @@
 			)
 		)
 		(property "LCSC PN" "C1519081"
-			(at 207.01 72.39 0)
+			(at 234.188 65.786 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11307,11 +11469,11 @@
 					(reference "U1")
 					(unit 1)
 				)
-				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/41e60eaf-6223-4c1c-9aff-98af239c75fe"
+				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/3f46cb45-eb17-47b3-80fe-652bae208432"
 					(reference "U1")
 					(unit 1)
 				)
-				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/e1600e09-3fb3-4dd3-93e7-93ab60a9447f"
+				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/41e60eaf-6223-4c1c-9aff-98af239c75fe"
 					(reference "U1")
 					(unit 1)
 				)

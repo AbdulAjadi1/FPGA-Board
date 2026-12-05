@@ -462,8 +462,19 @@
 					)
 				)
 			)
-			(symbol "93LC56B-I_SN_0_1"
-				(pin unspecified line
+			(symbol "93LC56B-I_SN_1_1"
+				(rectangle
+					(start -7.62 8.89)
+					(end 8.89 -10.16)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin bidirectional line
 					(at 16.51 7.62 180)
 					(length 7.62)
 					(name "CS"
@@ -481,7 +492,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 16.51 5.08 180)
 					(length 7.62)
 					(name "CLK"
@@ -499,7 +510,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 16.51 2.54 180)
 					(length 7.62)
 					(name "DI"
@@ -517,7 +528,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -15.24 6.35 0)
 					(length 7.62)
 					(name "DO"
@@ -535,7 +546,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -15.24 -7.62 0)
 					(length 7.62)
 					(name "VSS"
@@ -553,7 +564,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 16.51 -3.81 180)
 					(length 7.62)
 					(name "NC"
@@ -571,7 +582,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -15.24 2.54 0)
 					(length 7.62)
 					(name "NC"
@@ -589,7 +600,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 16.51 -7.62 180)
 					(length 7.62)
 					(name "VCC"
@@ -608,19 +619,6 @@
 					)
 				)
 			)
-			(symbol "93LC56B-I_SN_1_1"
-				(rectangle
-					(start -7.62 8.89)
-					(end 8.89 -10.16)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
 			(embedded_fonts no)
 		)
 		(symbol "BLM18AG121SN1D:BLM18AG121SN1D"
@@ -633,8 +631,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at 6.985 5.08 0)
+			(property "Reference" "L2"
+				(at 7.62 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -643,8 +641,8 @@
 					)
 				)
 			)
-			(property "Value" "BLM18AG121SN1D"
-				(at 6.985 -2.54 0)
+			(property "Value" "120Ohm / 100Mhz"
+				(at 7.62 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -653,7 +651,7 @@
 					)
 				)
 			)
-			(property "Footprint" "IND_BLM18_0603_MUR"
+			(property "Footprint" "footprints:IND_BLM18_0603_MUR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -678,6 +676,17 @@
 				)
 			)
 			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC PN" "C14709"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -829,7 +838,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 15.24 0 180)
 					(length 2.54)
 					(name "1"
@@ -847,7 +856,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
 					(name "2"
@@ -1885,7 +1894,29 @@
 					)
 				)
 			)
-			(property "LCSC PN" "C193662"
+			(property "LCSC PN" "C3025148"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Arrow Price/Stock" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1929,24 +1960,6 @@
 				)
 			)
 			(symbol "FT2232HQ_0_1"
-				(pin power_out line
-					(at 8.89 -110.49 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin input line
 					(at -7.62 -91.44 0)
 					(length 7.62)
@@ -1994,24 +2007,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 11.43 -110.49 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2091,42 +2086,6 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 13.97 -110.49 90)
-					(length 7.62)
-					(name "AGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 16.51 -110.49 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
 					(at 17.78 2.54 270)
 					(length 7.62)
@@ -2174,24 +2133,6 @@
 						)
 					)
 					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 19.05 -110.49 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2290,24 +2231,6 @@
 					)
 				)
 				(pin bidirectional line
-					(at 52.07 -19.05 180)
-					(length 7.62)
-					(name "ADBUS4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
 					(at 52.07 -21.59 180)
 					(length 7.62)
 					(name "ADBUS5"
@@ -2354,24 +2277,6 @@
 						)
 					)
 					(number "24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 21.59 -110.49 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "25"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2534,24 +2439,6 @@
 						)
 					)
 					(number "34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 24.13 -110.49 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "35"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2757,24 +2644,6 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 26.67 -110.49 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "47"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin bidirectional line
 					(at 52.07 -74.93 180)
 					(length 7.62)
@@ -2822,24 +2691,6 @@
 						)
 					)
 					(number "50"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 29.21 -110.49 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "51"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3081,24 +2932,6 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 31.75 -110.49 90)
-					(length 7.62)
-					(name "EPAD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "65"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
 			(symbol "FT2232HQ_1_1"
 				(polyline
@@ -3149,6 +2982,204 @@
 						(type none)
 					)
 				)
+				(pin passive line
+					(at 8.89 -110.49 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -110.49 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -110.49 90)
+					(length 7.62)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 16.51 -110.49 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 19.05 -110.49 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 52.07 -19.05 180)
+					(length 7.62)
+					(name "ADBUS4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -110.49 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 24.13 -110.49 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 26.67 -110.49 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 29.21 -110.49 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 31.75 -110.49 90)
+					(length 7.62)
+					(name "EPAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -3161,8 +3192,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "CR"
-				(at 5.08 4.445 0)
+			(property "Reference" "CR6"
+				(at 5.08 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3181,7 +3212,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SOD323F_NXP"
+			(property "Footprint" "footprints:SOD323F_NXP"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3206,6 +3237,39 @@
 				)
 			)
 			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC PN" "C133633"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Arrow Price/Stock" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3357,7 +3421,9 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+			)
+			(symbol "PMEG1030EJ_1_1"
+				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
 					(name ""
@@ -3375,7 +3441,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
 					(name ""
@@ -4054,6 +4120,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VBUS"
 			(power global)
 			(pin_numbers
@@ -4213,6 +4394,12 @@
 		(uuid "0fa02d10-9151-4069-bf21-e985a1771aea")
 	)
 	(junction
+		(at 166.37 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16025a93-f60b-4993-8705-29e64bb0d751")
+	)
+	(junction
 		(at 15.24 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4259,6 +4446,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2fa9cb33-d937-419c-9728-cfe4195d6bef")
+	)
+	(junction
+		(at 46.99 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3389af77-2359-42db-9b93-f47da4ec98cb")
 	)
 	(junction
 		(at 53.34 167.64)
@@ -4465,6 +4658,12 @@
 		(uuid "ad99b21a-81aa-4be7-8904-b1fec0827a72")
 	)
 	(junction
+		(at 123.19 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b18fafd2-c1a4-4cb9-bab3-3bc77f3cc672")
+	)
+	(junction
 		(at 134.62 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4487,6 +4686,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c715af64-3359-446d-83c6-c8329875221d")
+	)
+	(junction
+		(at 123.19 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d85fe868-e53d-433f-b9c8-e03513b38c13")
 	)
 	(junction
 		(at 162.56 175.26)
@@ -4547,6 +4752,118 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fbd960ab-5d24-41b2-a285-550390f75b78")
+	)
+	(no_connect
+		(at 187.96 132.08)
+		(uuid "210c265d-e900-4ca6-82c0-af701eafa5d3")
+	)
+	(no_connect
+		(at 187.96 124.46)
+		(uuid "2ab7fcc0-c650-42c2-8fcf-8aa40972532c")
+	)
+	(no_connect
+		(at 187.96 143.51)
+		(uuid "2f00c815-62e3-4c68-8a58-9c8b75228053")
+	)
+	(no_connect
+		(at 187.96 85.09)
+		(uuid "55142023-1afd-4d92-844b-eb39b8ad1701")
+	)
+	(no_connect
+		(at 187.96 127)
+		(uuid "610a902d-d588-4233-b3d7-610101764a43")
+	)
+	(no_connect
+		(at 187.96 153.67)
+		(uuid "65815283-78c5-4723-a5b0-4bcc8e9a2f4d")
+	)
+	(no_connect
+		(at 187.96 101.6)
+		(uuid "766f98c8-86b1-4366-aea1-bc727b0dadd5")
+	)
+	(no_connect
+		(at 187.96 109.22)
+		(uuid "77d7d026-a629-4719-834e-da88835a7c13")
+	)
+	(no_connect
+		(at 66.04 140.97)
+		(uuid "78b53475-a92a-4b6d-8203-fae778f1b038")
+	)
+	(no_connect
+		(at 187.96 156.21)
+		(uuid "803f8100-99d1-4fd9-acc9-8c00a67b147c")
+	)
+	(no_connect
+		(at 187.96 161.29)
+		(uuid "8bffa85e-686e-4306-a31a-b69a4ed9591f")
+	)
+	(no_connect
+		(at 187.96 134.62)
+		(uuid "8fa3f9f7-149a-4f14-bce8-bd85d18fd010")
+	)
+	(no_connect
+		(at 187.96 163.83)
+		(uuid "a94e3e13-9d67-4988-b0fe-c127e0359ce8")
+	)
+	(no_connect
+		(at 187.96 111.76)
+		(uuid "a9878dbe-8000-4ee3-9231-e29b52e9da5b")
+	)
+	(no_connect
+		(at 46.99 86.36)
+		(uuid "ae12971f-1185-417b-bad6-d82f96225665")
+	)
+	(no_connect
+		(at 187.96 106.68)
+		(uuid "b1594d04-2f2f-45c1-97a0-9dae211d9de0")
+	)
+	(no_connect
+		(at 187.96 121.92)
+		(uuid "b794158a-6367-43b2-93ae-e2d0cc33c1b8")
+	)
+	(no_connect
+		(at 187.96 99.06)
+		(uuid "bfe240c6-f486-4050-a1a2-08cf87df9436")
+	)
+	(no_connect
+		(at 128.27 157.48)
+		(uuid "c03801ac-1107-41ef-afad-ff382de57063")
+	)
+	(no_connect
+		(at 187.96 96.52)
+		(uuid "c7358f5e-1654-44f5-b6ef-a69430556af0")
+	)
+	(no_connect
+		(at 187.96 129.54)
+		(uuid "d1076fb6-2003-4ca4-9926-91ca22d6dfc2")
+	)
+	(no_connect
+		(at 187.96 93.98)
+		(uuid "d4d21826-fda4-4a2a-81b9-eae5523d2850")
+	)
+	(no_connect
+		(at 187.96 140.97)
+		(uuid "d6d92cf5-0dac-4f85-887a-4d18ebcc7e68")
+	)
+	(no_connect
+		(at 187.96 138.43)
+		(uuid "d78ab800-477e-4cb5-8110-8cb58c989398")
+	)
+	(no_connect
+		(at 187.96 104.14)
+		(uuid "d977fe24-0c8d-453a-9185-88ba0bfab12c")
+	)
+	(no_connect
+		(at 187.96 90.17)
+		(uuid "e3d49772-ea09-487b-9aae-6636e6596fb0")
+	)
+	(no_connect
+		(at 187.96 151.13)
+		(uuid "ead383cf-e364-4285-bf23-97a8a319f91d")
+	)
+	(no_connect
+		(at 97.79 147.32)
+		(uuid "f72b4a8f-23fe-4366-bf4c-d7f681824dd8")
 	)
 	(wire
 		(pts
@@ -5087,6 +5404,16 @@
 			(type default)
 		)
 		(uuid "41f22f9f-9f1d-41f4-8a93-7a6b0afc4070")
+	)
+	(wire
+		(pts
+			(xy 166.37 22.86) (xy 168.91 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42c706ea-8228-40ea-8533-b3e6d488b9c9")
 	)
 	(wire
 		(pts
@@ -5670,7 +5997,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 43.18) (xy 127 43.18)
+			(xy 119.38 43.18) (xy 123.19 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6230,6 +6557,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 43.18) (xy 127 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c90de9f1-ef68-4de4-920c-7980067508b1")
+	)
+	(wire
+		(pts
 			(xy 62.23 137.16) (xy 62.23 127)
 		)
 		(stroke
@@ -6330,7 +6667,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 22.86) (xy 168.91 22.86)
+			(xy 156.21 22.86) (xy 166.37 22.86)
 		)
 		(stroke
 			(width 0)
@@ -6430,6 +6767,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 22.86) (xy 127 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3b5372a-3a9e-415e-9470-1f0a0a28dd39")
+	)
+	(wire
+		(pts
 			(xy 156.21 58.42) (xy 156.21 22.86)
 		)
 		(stroke
@@ -6460,7 +6807,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 22.86) (xy 127 22.86)
+			(xy 121.92 22.86) (xy 123.19 22.86)
 		)
 		(stroke
 			(width 0)
@@ -8230,6 +8577,85 @@
 			(project "FPGA-BOARD"
 				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/748a1c73-b565-4242-ab5f-7bfd3a84c6a4"
 					(reference "R111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 123.19 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21ccaac8-95c4-4bf8-8180-3793415ac3b3")
+		(property "Reference" "#FLG020"
+			(at 123.19 41.275 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 123.19 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 123.19 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "598fb743-c6ba-416f-8853-b1ba11f073bc")
+		)
+		(instances
+			(project "FPGA-BOARD"
+				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/748a1c73-b565-4242-ab5f-7bfd3a84c6a4"
+					(reference "#FLG020")
 					(unit 1)
 				)
 			)
@@ -10297,6 +10723,85 @@
 			(project "FPGA-BOARD"
 				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/748a1c73-b565-4242-ab5f-7bfd3a84c6a4"
 					(reference "R131")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 46.99 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59e37aa7-4834-4d2b-a0f1-378ed196982c")
+		(property "Reference" "#FLG022"
+			(at 46.99 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 46.99 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 46.99 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92a98c12-1cf8-4ad2-9342-e714a730e38b")
+		)
+		(instances
+			(project "FPGA-BOARD"
+				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/748a1c73-b565-4242-ab5f-7bfd3a84c6a4"
+					(reference "#FLG022")
 					(unit 1)
 				)
 			)
@@ -14479,6 +14984,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 166.37 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0390874-9f80-402a-b40c-72c047614d49")
+		(property "Reference" "#FLG021"
+			(at 166.37 20.955 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 166.37 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 166.37 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "826d5c1c-95e0-412f-b476-a3b2b6b64940")
+		)
+		(instances
+			(project "FPGA-BOARD"
+				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/748a1c73-b565-4242-ab5f-7bfd3a84c6a4"
+					(reference "#FLG021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 102.87 151.13 270)
 		(unit 1)
@@ -15538,6 +16122,85 @@
 			(project "FPGA-BOARD"
 				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/748a1c73-b565-4242-ab5f-7bfd3a84c6a4"
 					(reference "C204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 123.19 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dbe86a06-dece-43a8-8c89-c877d825eef1")
+		(property "Reference" "#FLG019"
+			(at 123.19 20.955 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 123.19 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 123.19 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "552a161a-8fd9-46d9-b156-615ec1894353")
+		)
+		(instances
+			(project "FPGA-BOARD"
+				(path "/4a327bdf-04e5-4836-9c0a-5fb801c23f64/748a1c73-b565-4242-ab5f-7bfd3a84c6a4"
+					(reference "#FLG019")
 					(unit 1)
 				)
 			)
